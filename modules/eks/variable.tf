@@ -14,7 +14,7 @@ variable "private_subnets_id" {
 }
 variable "eks_version" {
   description = "The version of eks_cluster"
-  default     = "1.31"
+  default     = "1.36"
 
 }
 
