@@ -2,6 +2,8 @@
 
 Terraform that sets up an Amazon EKS cluster to run a browser version of Super Mario. Built by two friends to practise Kubernetes, Terraform and AWS.
 
+We ran the game on Amazon EKS and monitored it with Prometheus, Grafana and CloudWatch.
+
 ## What it creates
 
 Everything goes into the `eu-north-1` region unless you change it.
