@@ -14,7 +14,7 @@ variable "private_subnets_id" {
 }
 variable "eks_version" {
   description = "The version of eks_cluster"
-  default     = "1.31"
+  default     = "1.36"
 
 }
 
@@ -36,6 +36,11 @@ variable "eks_node_role_arn" {
 variable "node_instance_types" {
   description = "EC2 instance types for the managed node group"
   type        = list(string)
+}
+
+variable "node_security_group_id" {
+  description = "Security group ID to attach to worker nodes via launch template"
+  type        = string
 }
 
 variable "iam_role_arn" {
